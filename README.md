@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/rei-ascii-v2.svg" width="460" alt="Rei em ASCII colorido" />
+<img src="assets/rei-ascii-v3.svg" width="460" alt="Rei em ASCII colorido" />
 
 # Mayke Nogueira
 
